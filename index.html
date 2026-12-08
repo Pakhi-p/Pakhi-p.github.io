@@ -1,9 +1,201 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Pakhi</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>("your name")</title>
+<meta name="description" content="("one line about you")">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#fbfbfd; --card:#ffffff; --text:#1d2330; --muted:#5b6475;
+    --accent:#3b4cca; --line:#e3e6ee;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#10131c; --card:#171b27; --text:#eceef5; --muted:#9aa3b8; --accent:#8c9bff; --line:#262c3d; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Manrope",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .wrap{max-width:900px;margin:0 auto;padding:0 24px}
+
+  header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;flex-wrap:wrap;gap:8px}
+  nav .brand{font-weight:800;color:var(--text)}
+  nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;flex-wrap:wrap;font-size:.95rem}
+  nav ul a{color:var(--muted)}
+  nav ul a:hover{color:var(--accent);text-decoration:none}
+
+  .hero{display:flex;gap:40px;align-items:center;padding:72px 0 56px;flex-wrap:wrap}
+  .hero img{width:190px;height:190px;border-radius:50%;object-fit:cover;border:4px solid var(--accent)}
+  .hero .text{flex:1;min-width:260px}
+  .hero h1{font-size:clamp(2.2rem,6vw,3.4rem);line-height:1.1;margin:0 0 8px;font-weight:800}
+  .role{color:var(--accent);font-weight:700;margin:0 0 16px}
+  .hero p.lead{color:var(--muted);font-size:1.1rem;margin:0 0 24px;max-width:56ch}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{padding:10px 18px;border-radius:8px;border:1.5px solid var(--accent);font-weight:700;font-size:.95rem}
+  .btn.fill{background:var(--accent);color:#fff}
+  .btn.fill:hover{opacity:.9;text-decoration:none}
+  .btn:not(.fill):hover{background:var(--card);text-decoration:none}
+
+  section{padding:48px 0;border-top:1px solid var(--line)}
+  h2{font-size:1.6rem;margin:0 0 20px}
+  p{margin:0 0 14px;max-width:70ch}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .card h3{margin:0 0 6px;font-size:1.05rem}
+  .card p{color:var(--muted);margin:0;font-size:.95rem}
+
+  .item{padding-left:18px;border-left:3px solid var(--accent);margin-bottom:22px}
+  .item .when{color:var(--muted);font-size:.9rem}
+  .item h3{margin:2px 0;font-size:1.05rem}
+  .item p{color:var(--muted);margin:0;font-size:.95rem}
+
+  .news li{display:flex;gap:18px;margin-bottom:12px}
+  .news{list-style:none;padding:0;margin:0}
+  .news .date{min-width:90px;color:var(--accent);font-weight:700;font-size:.9rem}
+
+  .pub{margin-bottom:22px}
+  .pub .venue{display:inline-block;font-size:.8rem;font-weight:700;border:1px solid var(--accent);color:var(--accent);border-radius:6px;padding:0 8px;margin-bottom:4px}
+  .pub h3{margin:0 0 2px;font-size:1.05rem}
+  .pub .authors{color:var(--muted);margin:0 0 4px;font-size:.95rem}
+  .pub .me{color:var(--text);font-weight:700}
+  details{margin-top:6px}
+  summary{cursor:pointer;color:var(--accent);font-weight:700;font-size:.9rem}
+  pre{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;overflow-x:auto;font-size:.8rem}
+
+  .contact-list{list-style:none;padding:0;margin:0}
+  .contact-list li{margin-bottom:6px}
+  footer{padding:28px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <h1>Hello, this is my website!</h1>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#top">("your name")</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <img src="photo.jpg" alt="Photo of (&quot;your name&quot;)">
+    <div class="text">
+      <h1>("your name")</h1>
+      <p class="role">("your position, e.g. PhD Scholar")  ("your institute")</p>
+      <p class="lead">("2-3 lines about your research. Example: I work on ... with a focus on ...")</p>
+      <div class="btns">
+        <a class="btn fill" href="mailto:(&quot;your email&quot;)">Email me</a>
+        <a class="btn" href="#publications">Publications</a>
+        <a class="btn" href="cv.pdf">Download CV</a>
+        <a class="btn" href="(&quot;google scholar link&quot;)">Google Scholar</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About me</h2>
+    <p>("paragraph 1: who you are, your department, institute, and supervisor names")</p>
+    <p>("paragraph 2: your broader research goal and what problems you work on")</p>
+    <p>("paragraph 3: your earlier studies or background, optional")</p>
+  </section>
+
+  <!-- RESEARCH -->
+  <section id="research">
+    <h2>Research interests</h2>
+    <div class="grid">
+      <div class="card"><h3>("research area 1")</h3><p>("one-line description")</p></div>
+      <div class="card"><h3>("research area 2")</h3><p>("one-line description")</p></div>
+      <div class="card"><h3>("research area 3")</h3><p>("one-line description")</p></div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="item">
+      <div class="when">("start year") to ("end year or Present")</div>
+      <h3>("degree, e.g. PhD in Computer Science")</h3>
+      <p>("institute name") , Advisor: ("supervisor name")</p>
+    </div>
+    <div class="item">
+      <div class="when">("start year") to ("end year")</div>
+      <h3>("degree, e.g. M.Tech in ...")</h3>
+      <p>("institute name")</p>
+    </div>
+    <div class="item">
+      <div class="when">("start year") to ("end year")</div>
+      <h3>("degree, e.g. B.E. in ...")</h3>
+      <p>("college name")</p>
+    </div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section id="publications">
+    <h2>Publications</h2>
+    <div class="pub">
+      <span class="venue">("conference or journal, year")</span>
+      <h3>("paper title")</h3>
+      <p class="authors"><span class="me">("your name")</span>, ("co-author names")</p>
+      <p>("2-line summary of the paper")</p>
+      <a href="(&quot;paper link&quot;)">Read paper</a>
+      <details>
+        <summary>BibTeX</summary>
+<pre>@inproceedings{("citation key"),
+  title  = {("paper title")},
+  author = {("authors")},
+  year   = {("year")}
+}</pre>
+      </details>
+    </div>
+    <!-- To add another paper, copy the whole <div class="pub"> ... </div> block and paste it below this line -->
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <h2>News</h2>
+    <ul class="news">
+      <li><span class="date">("Month Year")</span><span>("news 1, e.g. Paper accepted at ...")</span></li>
+      <li><span class="date">("Month Year")</span><span>("news 2")</span></li>
+      <li><span class="date">("Month Year")</span><span>("news 3")</span></li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <ul class="contact-list">
+      <li>Email: <a href="mailto:(&quot;your email&quot;)">("your email")</a></li>
+      <li>Phone: ("contact no")</li>
+      <li>Office: ("lab / department / institute address")</li>
+      <li><a href="(&quot;github link&quot;)">GitHub</a> , <a href="(&quot;linkedin link&quot;)">LinkedIn</a> , <a href="(&quot;google scholar link&quot;)">Google Scholar</a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">&copy; ("year") ("your name")</div>
+</footer>
+
 </body>
 </html>
